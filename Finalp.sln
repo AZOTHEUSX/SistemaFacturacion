@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37203.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Finalp", "Finalp.csproj", "{7D5BCC2D-B43C-4ED3-9505-A93BC173765B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Finalp.Tests", "..\Finalp.Tests\Finalp.Tests.csproj", "{1AC3194E-29E8-4B90-81B9-5EBB839A1E92}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D5BCC2D-B43C-4ED3-9505-A93BC173765B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D5BCC2D-B43C-4ED3-9505-A93BC173765B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D5BCC2D-B43C-4ED3-9505-A93BC173765B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D5BCC2D-B43C-4ED3-9505-A93BC173765B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AC3194E-29E8-4B90-81B9-5EBB839A1E92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AC3194E-29E8-4B90-81B9-5EBB839A1E92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AC3194E-29E8-4B90-81B9-5EBB839A1E92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AC3194E-29E8-4B90-81B9-5EBB839A1E92}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2D9B58AC-5332-4DE0-A506-3E4AE124C8C8}
+	EndGlobalSection
+EndGlobal
